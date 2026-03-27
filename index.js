@@ -9,7 +9,7 @@ app.use(express.static('public')); // Serve static files from the 'public' direc
 const port = process.env.port || 8000; // Use the port from .env file or default to 8000
 
 
-app.get('/', (req, res) => res.json({ message: 'Hello World!' })); 
+app.get('/health', (req, res) => res.json({ message: 'Hello World!' })); 
 app.get("/info", (req, res) => {
     const name = req.query.name;
     const age = req.query.age; 
